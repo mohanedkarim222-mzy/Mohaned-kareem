@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أدوات الواجهة الأمامية: HTML وCSS وJavaScript</title>
+  <meta name="description" content="تعرّف على الأدوات الثلاث التي يُبنى بها كل موقع: HTML للهيكل، وCSS للمظهر، وJavaScript للسلوك.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="الصفحة الرئيسية">
+      <span class="dot html"></span><span class="dot css"></span><span class="dot js"></span>
+      <span>الواجهة الأمامية</span>
+    </a>
+    <nav id="mainNav" aria-label="التنقل">
+      <a href="index.html" aria-current="page">الرئيسية</a>
+      <a href="roadmap.html">خطة التعلّم</a>
+      <a href="resources.html">مصادر</a>
+      <a href="team.html">فريق العمل</a>
+    </nav>
+    <button id="themeToggle" class="theme-btn" type="button" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+      <span class="theme-label">داكن</span>
+    </button>
+    <button id="menuBtn" class="menu-btn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>ثلاث أدوات تبني كل موقع تراه</h1>
+        <p>كل صفحة على الإنترنت تقوم على HTML وCSS وJavaScript. الأولى تبني الهيكل، والثانية ترتّب المظهر، والثالثة تضيف التفاعل. جرّب بنفسك: شغّل كل أداة وشاهد ما يتغيّر.</p>
+      </div>
+
+      <div class="lab" aria-label="تجربة تفاعلية">
+        <div class="switches" role="group" aria-label="تشغيل الأدوات">
+          <label class="sw html"><input type="checkbox" checked disabled> <span>HTML</span></label>
+          <label class="sw css"><input type="checkbox" id="swCss"> <span>CSS</span></label>
+          <label class="sw js"><input type="checkbox" id="swJs"> <span>JavaScript</span></label>
+        </div>
+
+        <div class="stage" id="stage">
+          <article class="mini">
+            <h3>رحلة إلى الأقصر</h3>
+            <p>ثلاثة أيام بين المعابد ووادي الملوك.</p>
+            <button type="button" id="miniBtn">أعجبني</button>
+            <span id="miniCount" class="count" hidden>0</span>
+          </article>
+        </div>
+        <p class="lab-note" id="labNote">HTML فقط: عنوان وفقرة وزر بلا أي تنسيق، والزر لا يفعل شيئًا.</p>
+      </div>
+    </section>
+
+    <section class="tool" id="html" data-tool="html">
+      <div class="tool-head">
+        <span class="badge html">HTML</span>
+        <h2>الهيكل: ما الذي يوجد في الصفحة؟</h2>
+      </div>
+      <div class="tool-body">
+        <div>
+          <p>HTML لغة وسم تصف محتوى الصفحة: العناوين والفقرات والصور والروابط والنماذج. المتصفح يقرأها ويبني منها الصفحة، وقارئات الشاشة ومحركات البحث تعتمد عليها لفهم المحتوى.</p>
+          <ul>
+            <li>العناصر الدلالية مثل <code>header</code> و<code>main</code> و<code>article</code> تجعل الصفحة مفهومة للجميع.</li>
+            <li>النصوص البديلة للصور تساعد من لا يستطيع رؤيتها.</li>
+            <li>النماذج والأزرار تجمع مدخلات الزائر.</li>
+          </ul>
+        </div>
+        <pre dir="ltr" aria-label="مثال HTML"><code>&lt;article&gt;
+  &lt;h3&gt;رحلة إلى الأقصر&lt;/h3&gt;
+  &lt;p&gt;ثلاثة أيام بين المعابد.&lt;/p&gt;
+  &lt;button&gt;أعجبني&lt;/button&gt;
+&lt;/article&gt;</code></pre>
+      </div>
+    </section>
+
+    <section class="tool" id="css" data-tool="css">
+      <div class="tool-head">
+        <span class="badge css">CSS</span>
+        <h2>المظهر: كيف تبدو الصفحة؟</h2>
+      </div>
+      <div class="tool-body">
+        <div>
+          <p>CSS تحدد الألوان والخطوط والمسافات وترتيب العناصر على الشاشة. وبقواعد قليلة يتغيّر شكل الموقع كله، ويتكيّف مع الهاتف والحاسوب.</p>
+          <ul>
+            <li>المتغيّرات مثل <code>--accent</code> تتيح تغيير ألوان الموقع من مكان واحد، وهذا ما يعمل به زر الوضع الداكن هنا.</li>
+            <li>Flexbox وGrid يرتّبان العناصر دون حيل معقدة.</li>
+            <li>استعلامات الوسائط تجعل التصميم يناسب كل حجم شاشة.</li>
+          </ul>
+        </div>
+        <pre dir="ltr" aria-label="مثال CSS"><code>.card {
+  padding: 1rem;
+  border-radius: 12px;
+  background: var(--surface);
+}
+.card button {
+  background: var(--accent);
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="tool" id="js" data-tool="js">
+      <div class="tool-head">
+        <span class="badge js">JavaScript</span>
+        <h2>السلوك: ماذا يحدث عند التفاعل؟</h2>
+      </div>
+      <div class="tool-body">
+        <div>
+          <p>JavaScript لغة برمجة تعمل داخل المتصفح. تستمع لنقرات الزائر وكتابته، وتغيّر الصفحة دون إعادة تحميلها، وتتصل بالخوادم لجلب البيانات.</p>
+          <ul>
+            <li>الأحداث مثل <code>click</code> تربط تصرّف الزائر برد فعل الصفحة.</li>
+            <li>الوصول إلى عناصر الصفحة وتعديلها عبر <code>document</code>.</li>
+            <li>طلبات <code>fetch</code> تجلب بيانات جديدة في الخلفية.</li>
+          </ul>
+        </div>
+        <pre dir="ltr" aria-label="مثال JavaScript"><code>let likes = 0;
+button.addEventListener("click", () =&gt; {
+  likes++;
+  counter.textContent = likes;
+});</code></pre>
+      </div>
+    </section>
+
+    <section class="together" id="together">
+      <h2>كيف تعمل معًا؟</h2>
+      <p class="lead">تخيّل بناء بيت: HTML هو الجدران والأبواب، وCSS هو الطلاء والأثاث، وJavaScript هو الكهرباء التي تضيء المصابيح عند الضغط على المفتاح.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">الأداة</th><th scope="col">دورها</th><th scope="col">لو غابت</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><span class="badge html">HTML</span></th><td>تحدد المحتوى وبنيته</td><td>لا توجد صفحة أصلًا</td></tr>
+            <tr><th scope="row"><span class="badge css">CSS</span></th><td>تتحكم بالشكل والتخطيط</td><td>صفحة صحيحة لكنها بلا تنسيق</td></tr>
+            <tr><th scope="row"><span class="badge js">JavaScript</span></th><td>تضيف التفاعل والمنطق</td><td>صفحة جميلة لكنها ثابتة</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="next">ابدأ بالترتيب: اكتب الهيكل بـ HTML، ثم نسّقه بـ CSS، ثم أضف التفاعل بـ JavaScript.</p>
+    </section>
+
+    <section class="playground" id="playground">
+      <h2>جرّب بنفسك</h2>
+      <p class="lead">عدّل الكود وشاهد النتيجة في صفحة تجريبية مستقلة. ابدأ بـ HTML وحده، ثم فعّل CSS، ثم JavaScript، وراقب ما يتغيّر. ما تكتبه هنا يعمل داخل إطار معزول ولا يؤثر على الموقع.</p>
+
+      <div class="pg">
+        <div class="pg-editor">
+          <div class="pg-tabs" role="tablist" aria-label="ملفات الكود">
+            <button type="button" role="tab" id="tab-html" aria-selected="true" aria-controls="pane-html" data-pane="html" class="html">HTML</button>
+            <button type="button" role="tab" id="tab-css" aria-selected="false" aria-controls="pane-css" data-pane="css" class="css" tabindex="-1">CSS</button>
+            <button type="button" role="tab" id="tab-js" aria-selected="false" aria-controls="pane-js" data-pane="js" class="js" tabindex="-1">JavaScript</button>
+          </div>
+          <div class="pg-pane" id="pane-html" role="tabpanel" aria-labelledby="tab-html">
+            <textarea id="srcHtml" dir="ltr" spellcheck="false" aria-label="كود HTML"></textarea>
+          </div>
+          <div class="pg-pane" id="pane-css" role="tabpanel" aria-labelledby="tab-css" hidden>
+            <textarea id="srcCss" dir="ltr" spellcheck="false" aria-label="كود CSS"></textarea>
+          </div>
+          <div class="pg-pane" id="pane-js" role="tabpanel" aria-labelledby="tab-js" hidden>
+            <textarea id="srcJs" dir="ltr" spellcheck="false" aria-label="كود JavaScript"></textarea>
+          </div>
+          <div class="pg-actions">
+            <button type="button" class="btn primary" id="pgRun">تشغيل الكود</button>
+            <button type="button" class="btn" id="pgReset">إعادة الضبط</button>
+          </div>
+        </div>
+
+        <div class="pg-result">
+          <div class="switches" role="group" aria-label="الأدوات المشمولة في النتيجة">
+            <label class="sw html"><input type="checkbox" checked disabled> <span>HTML</span></label>
+            <label class="sw css"><input type="checkbox" id="incCss"> <span>CSS</span></label>
+            <label class="sw js"><input type="checkbox" id="incJs"> <span>JavaScript</span></label>
+          </div>
+          <div class="browser">
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>صفحتك التجريبية</span></div>
+            <iframe id="pgFrame" title="نتيجة الكود" sandbox="allow-scripts"></iframe>
+          </div>
+          <p class="lab-note" id="pgNote" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="foot">
+    <p>مشروع تعريفي عن أساسيات تطوير الواجهة الأمامية.</p>
+  </footer>
+
+</body>
+</html>

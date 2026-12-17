@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خطة التعلّم | الواجهة الأمامية</title>
+  <meta name="description" content="خطة من ست محطات لتعلّم HTML وCSS وJavaScript وبناء أول موقع.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="الصفحة الرئيسية">
+      <span class="dot html"></span><span class="dot css"></span><span class="dot js"></span>
+      <span>الواجهة الأمامية</span>
+    </a>
+    <nav id="mainNav" aria-label="التنقل">
+      <a href="index.html">الرئيسية</a>
+      <a href="roadmap.html" aria-current="page">خطة التعلّم</a>
+      <a href="resources.html">مصادر</a>
+      <a href="team.html">فريق العمل</a>
+    </nav>
+    <button id="themeToggle" class="theme-btn" type="button" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false">
+      <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+      <span class="theme-label">داكن</span>
+    </button>
+    <button id="menuBtn" class="menu-btn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h1>خطة التعلّم</h1>
+      <p class="lead">ست محطات مرتبة تأخذك من أول وسم HTML إلى موقع كامل. المدد المذكورة اقتراحات، وتختلف حسب وقتك.</p>
+    </section>
+    <ol class="steps">
+      <li class="step html"><span class="step-no" aria-hidden="true">1</span><div><h3>أساسيات HTML</h3><p class="dur">المدة المقترحة: أسبوع واحد</p><p>تعلّم العناوين والفقرات والقوائم والروابط والصور، ثم النماذج والجداول. اختم بصفحة تعريفية عن نفسك.</p></div></li>
+      <li class="step css"><span class="step-no" aria-hidden="true">2</span><div><h3>أساسيات CSS</h3><p class="dur">المدة المقترحة: أسبوعان</p><p>الألوان والخطوط والمسافات ونموذج الصندوق، ثم المحددات والمتغيّرات. نسّق صفحتك التعريفية بها.</p></div></li>
+      <li class="step css"><span class="step-no" aria-hidden="true">3</span><div><h3>التخطيط والتجاوب</h3><p class="dur">المدة المقترحة: أسبوع واحد</p><p>رتّب العناصر بـ Flexbox وGrid، واجعل الصفحة تناسب الهاتف والحاسوب باستعلامات الوسائط.</p></div></li>
+      <li class="step js"><span class="step-no" aria-hidden="true">4</span><div><h3>أساسيات JavaScript</h3><p class="dur">المدة المقترحة: أسبوعان</p><p>المتغيّرات والشروط والحلقات والدوال، ثم المصفوفات والكائنات. تدرّب على مسائل صغيرة قبل الانتقال.</p></div></li>
+      <li class="step js"><span class="step-no" aria-hidden="true">5</span><div><h3>التفاعل مع الصفحة</h3><p class="dur">المدة المقترحة: أسبوعان</p><p>اختر عناصر الصفحة وعدّلها عبر DOM، واستمع للأحداث مثل النقر والكتابة، ثم اجلب البيانات بـ fetch.</p></div></li>
+      <li class="step final"><span class="step-no" aria-hidden="true">6</span><div><h3>مشروع كامل</h3><p class="dur">المدة المقترحة: أسبوعان</p><p>اجمع الأدوات الثلاث في موقع حقيقي، كموقع عن هوايتك أو مشروعك. المشروع يثبّت ما تعلمته أكثر من أي تمرين منفصل.</p></div></li>
+    </ol>
+    <p class="next">جاهز للتطبيق؟ جرّب الكود مباشرة في <a href="index.html#playground">قسم التجربة</a> بالصفحة الرئيسية.</p>
+  </main>
+
+  <footer class="foot">
+    <p>مشروع تعريفي عن أساسيات تطوير الواجهة الأمامية.</p>
+  </footer>
+
+</body>
+</html>
